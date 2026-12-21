@@ -1,0 +1,1795 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vishakha Rami | Cybersecurity & Digital Forensics Portfolio</title>
+
+<meta name="description" content="Explore the professional portfolio of Vishakha Rami, B.Sc. IT graduate specializing in Architecture and Network Security, with interests in Cybersecurity, Digital Forensics and Information Security.">
+
+<meta name="keywords" content="Vishakha Rami, Cybersecurity Portfolio, Digital Forensics, Network Security, BSc IT Graduate, SOC Analyst, Information Security">
+
+<meta name="author" content="Vishakha Rami">
+<meta name="theme-color" content="#080d19">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =========================
+   GLOBAL DESIGN
+========================= */
+
+:root {
+    --bg: #080d19;
+    --bg2: #0c1424;
+    --card: #101b2e;
+    --card2: #142139;
+    --blue: #3b82f6;
+    --cyan: #06b6d4;
+    --purple: #8b5cf6;
+    --text: #e8eef9;
+    --muted: #9baac0;
+    --border: rgba(148,163,184,0.15);
+    --gradient: linear-gradient(120deg,#2563eb,#06b6d4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1,h2,h3,h4 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+section {
+    padding: 105px 0;
+    scroll-margin-top: 85px;
+}
+
+.section-label {
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: clamp(30px,4vw,43px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+.gradient-text {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .3s;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background: var(--gradient);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(37,99,235,.25);
+}
+
+.btn-outline {
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: rgba(255,255,255,.02);
+}
+
+.btn-outline:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(8,13,25,.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-content {
+    height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--cyan);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 120px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 85% 35%,rgba(37,99,235,.15),transparent 38%),
+        radial-gradient(ellipse at 10% 85%,rgba(6,182,212,.08),transparent 35%),
+        var(--bg);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);
+    background-size: 50px 50px;
+    mask-image: linear-gradient(to bottom,black,transparent);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 15px;
+    border: 1px solid rgba(6,182,212,.3);
+    background: rgba(6,182,212,.07);
+    color: #67e8f9;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 28px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #22c55e;
+}
+
+.hero h1 {
+    font-size: clamp(42px,7vw,76px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
+.hero-role {
+    font-size: clamp(16px,2.5vw,23px);
+    color: #b8c8dc;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+.hero-description {
+    max-width: 730px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.social-links a {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    color: #aabbd1;
+    transition: .3s;
+    font-size: 18px;
+}
+
+.social-links a:hover {
+    color: var(--cyan);
+    border-color: var(--cyan);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    background: var(--bg2);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-text p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.mission-box {
+    background: linear-gradient(135deg,rgba(37,99,235,.13),rgba(6,182,212,.06));
+    border: 1px solid rgba(6,182,212,.2);
+    border-left: 3px solid var(--cyan);
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.mission-box p {
+    color: #d6e5f7;
+    font-style: italic;
+    margin: 0;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-card {
+    padding: 22px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.info-card i {
+    font-size: 24px;
+    color: var(--cyan);
+    margin-bottom: 12px;
+}
+
+.info-card h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: 13px;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    border-color: rgba(6,182,212,.5);
+    transform: translateY(-5px);
+}
+
+.skill-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.skill-heading i {
+    font-size: 24px;
+    color: var(--cyan);
+}
+
+.skill-heading h3 {
+    font-size: 17px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-tags span {
+    background: rgba(37,99,235,.10);
+    color: #b9d8ff;
+    border: 1px solid rgba(59,130,246,.18);
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects {
+    background: var(--bg2);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 25px;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--blue);
+    box-shadow: 0 15px 35px rgba(0,0,0,.2);
+}
+
+.project-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: rgba(37,99,235,.13);
+    color: var(--cyan);
+    border-radius: 10px;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.project-tags span {
+    color: #7dd3fc;
+    background: rgba(6,182,212,.08);
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+/* =========================
+   EXPERIENCE & EDUCATION
+========================= */
+
+.timeline {
+    max-width: 850px;
+    border-left: 2px solid rgba(6,182,212,.35);
+    margin-left: 12px;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 30px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 15px rgba(6,182,212,.5);
+}
+
+.timeline-date {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.timeline-item h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.timeline-item h4 {
+    color: #9db2cd;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 13px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================
+   CAREER SECTION
+========================= */
+
+.career {
+    background: var(--bg2);
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+
+.career-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+    transition: .3s;
+}
+
+.career-card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-4px);
+}
+
+.career-card i {
+    color: var(--cyan);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.career-card h3 {
+    font-size: 14px;
+}
+
+.open-text {
+    text-align: center;
+    margin-top: 35px;
+    padding: 25px;
+    background: rgba(37,99,235,.08);
+    border: 1px solid rgba(37,99,235,.2);
+    border-radius: 10px;
+    color: #cbdcf2;
+}
+
+/* =========================
+   LEARNING SECTION
+========================= */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+
+.learning-card {
+    padding: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.learning-card i {
+    color: var(--purple);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.learning-card h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.learning-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    background: var(--bg2);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 45px;
+}
+
+.contact-info p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.contact-item i {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    background: rgba(37,99,235,.12);
+    color: var(--cyan);
+    border-radius: 9px;
+}
+
+.contact-item span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.contact-item strong {
+    display: block;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.contact-form {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 13px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    color: #c5d3e5;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    background: #0a1322;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--cyan);
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 35px 0;
+    background: #060a13;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-content p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-social a {
+    color: var(--muted);
+    font-size: 19px;
+    transition: .3s;
+}
+
+.footer-social a:hover {
+    color: var(--cyan);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:1000px) {
+    .projects-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+@media(max-width:768px) {
+
+    section {
+        padding: 75px 0;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: #0c1424;
+        padding: 20px 6%;
+        border-bottom: 1px solid var(--border);
+        gap: 17px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-grid,
+    .learning-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+}
+
+@media(max-width:480px) {
+    .about-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .career-grid,
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+<div class="container nav-content">
+
+<a href="#home" class="logo">
+Vishakha<span>.</span>
+</a>
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Toggle navigation" aria-expanded="false">
+<i class="fas fa-bars"></i>
+</button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#career">Career</a></li>
+<li><a href="#learning">Learning</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</div>
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content reveal">
+
+<div class="availability">
+<span class="status-dot"></span>
+Cybersecurity | Digital Forensics | Network Security
+</div>
+
+<h1>
+Hello, I'm<br>
+<span class="gradient-text">Vishakha Rami.</span>
+</h1>
+
+<div class="hero-role">
+Cybersecurity Enthusiast |
+Digital Forensics Learner |
+Network Security Graduate
+</div>
+
+<p class="hero-description">
+I am a B.Sc. Information Technology graduate with an
+academic background in Architecture and Network Security.
+I am passionate about cybersecurity, digital investigations,
+network protection, threat intelligence and security operations.
+
+I enjoy working with cybersecurity tools, exploring
+security concepts, analyzing network traffic and developing
+practical technical skills. My goal is to build a career
+in cybersecurity and contribute to creating safer digital environments.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn btn-primary">
+Explore My Projects
+<i class="fas fa-arrow-right"></i>
+</a>
+
+<a href="#contact" class="btn btn-outline">
+Contact Me
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+<div class="social-links">
+
+<a href="https://www.linkedin.com/in/vishakha-rami-0531bb322/"
+target="_blank" rel="noopener noreferrer"
+aria-label="LinkedIn">
+<i class="fab fa-linkedin-in"></i>
+</a>
+
+<a href="https://github.com/ramivishakha"
+target="_blank" rel="noopener noreferrer"
+aria-label="GitHub">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="#contact" aria-label="Contact">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+<div class="container">
+
+<div class="about-grid">
+
+<div class="about-text reveal">
+
+<div class="section-label">01 / About Me</div>
+
+<h2 class="section-title">
+Building a Foundation in
+<span class="gradient-text">Cybersecurity.</span>
+</h2>
+
+<p>
+I am a Bachelor of Science in Information Technology
+graduate from Gujarat University, Ahmedabad, with an
+academic specialization in Architecture and Network Security.
+</p>
+
+<p>
+My interests include Digital Forensics, Information Security,
+Network Security and Cybersecurity Operations.
+I have explored practical cybersecurity tools and participated
+in technical lab exercises involving network analysis,
+digital investigation and threat intelligence.
+</p>
+
+<p>
+I believe in continuous learning, technical curiosity,
+problem-solving and developing practical knowledge
+through hands-on exploration.
+</p>
+
+<div class="mission-box">
+<p>
+"My mission is to continuously develop my cybersecurity
+knowledge, strengthen my practical investigation skills,
+and contribute to protecting digital systems and information."
+</p>
+</div>
+
+</div>
+
+<div class="about-cards reveal">
+
+<div class="info-card">
+<i class="fas fa-graduation-cap"></i>
+<h3>Education</h3>
+<p>B.Sc. Information Technology</p>
+</div>
+
+<div class="info-card">
+<i class="fas fa-shield-halved"></i>
+<h3>Specialization</h3>
+<p>Architecture & Network Security</p>
+</div>
+
+<div class="info-card">
+<i class="fas fa-magnifying-glass-chart"></i>
+<h3>Interests</h3>
+<p>Digital Forensics & Investigation</p>
+</div>
+
+<div class="info-card">
+<i class="fas fa-terminal"></i>
+<h3>Approach</h3>
+<p>Practical Learning & Research</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+<div class="container">
+
+<div class="section-label">02 / Technical Expertise</div>
+
+<h2 class="section-title">
+Technical <span class="gradient-text">Skills.</span>
+</h2>
+
+<p class="section-description">
+Technologies, tools and technical areas explored through
+academic learning and practical cybersecurity exercises.
+</p>
+
+<div class="skills-grid">
+
+<div class="skill-card reveal">
+<div class="skill-heading">
+<i class="fas fa-shield-halved"></i>
+<h3>Cybersecurity Tools</h3>
+</div>
+
+<div class="skill-tags">
+<span>Kali Linux</span>
+<span>Nmap</span>
+<span>Metasploit</span>
+<span>Hashcat</span>
+<span>Wireshark</span>
+<span>VirusTotal</span>
+<span>AbuseIPDB</span>
+<span>Wazuh</span>
+<span>Zabbix</span>
+<span>Autopsy</span>
+<span>Volatility</span>
+</div>
+</div>
+
+
+<div class="skill-card reveal">
+<div class="skill-heading">
+<i class="fas fa-network-wired"></i>
+<h3>Network Security</h3>
+</div>
+
+<div class="skill-tags">
+<span>OSI Model</span>
+<span>TCP/IP</span>
+<span>DNS</span>
+<span>DHCP</span>
+<span>SSH</span>
+<span>FTP</span>
+<span>HTTP/HTTPS</span>
+<span>Firewalls</span>
+<span>IDS/IPS</span>
+<span>Network Monitoring</span>
+<span>SIEM</span>
+<span>SOAR</span>
+<span>Traffic Analysis</span>
+</div>
+</div>
+
+
+<div class="skill-card reveal">
+<div class="skill-heading">
+<i class="fas fa-magnifying-glass"></i>
+<h3>Digital Forensics</h3>
+</div>
+
+<div class="skill-tags">
+<span>Disk Forensics</span>
+<span>Memory Forensics</span>
+<span>Windows Event Logs</span>
+<span>Registry Forensics</span>
+<span>Autopsy Investigation</span>
+<span>Disk Image Cloning</span>
+<span>Evidence Analysis</span>
+</div>
+</div>
+
+
+<div class="skill-card reveal">
+<div class="skill-heading">
+<i class="fas fa-code"></i>
+<h3>Programming & Systems</h3>
+</div>
+
+<div class="skill-tags">
+<span>Python</span>
+<span>C Programming</span>
+<span>Linux Administration</span>
+<span>Windows OS</span>
+<span>Cryptography</span>
+<span>RSA</span>
+<span>HMAC</span>
+<span>Cisco Packet Tracer</span>
+<span>FortiGate</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section class="projects" id="projects">
+
+<div class="container">
+
+<div class="section-label">03 / Practical Work</div>
+
+<h2 class="section-title">
+Featured <span class="gradient-text">Projects.</span>
+</h2>
+
+<p class="section-description">
+Academic projects, cybersecurity investigations,
+technical exercises and threat intelligence research.
+</p>
+
+<div class="projects-grid">
+
+<div class="project-card reveal">
+<div class="project-icon">
+<i class="fas fa-clock-rotate-left"></i>
+</div>
+<h3>Identifying Old Login Portals Using Wayback Machine</h3>
+<p>
+Researching historical website versions and identifying
+previously accessible login portals using archived web resources.
+</p>
+<div class="project-tags">
+<span>OSINT</span>
+<span>Wayback Machine</span>
+<span>Web Research</span>
+</div>
+</div>
+
+
+<div class="project-card reveal">
+<div class="project-icon">
+<i class="fas fa-fingerprint"></i>
+</div>
+<h3>Digital Footprint Analysis of an Organization</h3>
+<p>
+Examining publicly available digital information to understand
+an organization's online presence and potential security exposure.
+</p>
+<div class="project-tags">
+<span>OSINT</span>
+<span>Digital Footprint</span>
+<span>Security Research</span>
+</div>
+</div>
+
+
+<div class="project-card reveal">
+<div class="project-icon">
+<i class="fas fa-user-shield"></i>
+</div>
+<h3>SOC Analyst Investigation Lab</h3>
+<p>
+Practical exercises involving security event investigation,
+log analysis and threat identification.
+</p>
+<div class="project-tags">
+<span>SOC</span>
+<span>Log Analysis</span>
+<span>Wazuh</span>
+</div>
+</div>
+
+
+<div class="project-card reveal">
+<div class="project-icon">
+<i class="fas fa-bug"></i>
+</div>
+<h3>Threat Intelligence Analysis – Mozi Botnet</h3>
+<p>
+Research and analysis of the Mozi botnet and its
+cybersecurity implications.
+</p>
+<div class="project-tags">
+<span>Threat Intelligence</span>
+<span>Botnet</span>
+<span>Research</span>
+</div>
+</div>
+
+
+<div class="project-card reveal">
+<div class="project-icon">
+<i class="fas fa-network-wired"></i>
+</div>
+<h3>Threat Intelligence Analysis – Mirai Botnet</h3>
+<p>
+Studying botnet behavior, IoT security threats
+and associated attack indicators.
+</p>
+<div class="project-tags">
+<span>Mirai</span>
+<span>IoT Security</span>
+<span>Threat Research</span>
+</div>
+</div>
+
+
+<div class="project-card reveal">
+<div class="project-icon">
+<i class="fas fa-chart-line"></i>
+</div>
+<h3>Network Traffic and PCAP Analysis</h3>
+<p>
+Analyzing captured network traffic using Wireshark to
+understand protocols, network behavior and suspicious activities.
+</p>
+<div class="project-tags">
+<span>Wireshark</span>
+<span>PCAP</span>
+<span>Network Analysis</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+
+<section id="experience">
+
+<div class="container">
+
+<div class="section-label">04 / Professional Journey</div>
+
+<h2 class="section-title">
+Internship <span class="gradient-text">Experience.</span>
+</h2>
+
+<p class="section-description">
+My professional learning journey and industry exposure.
+</p>
+
+<div class="timeline">
+
+<div class="timeline-item reveal">
+
+<div class="timeline-date">
+FEBRUARY 2026 – MARCH 2026
+</div>
+
+<h3>Cybersecurity Intern</h3>
+
+<h4>GRRAS IT Solutions Pvt. Ltd.</h4>
+
+<p>
+Completed a cybersecurity internship focused on practical
+technical learning and cybersecurity-related activities.
+</p>
+
+<p style="margin-top:12px;">
+<strong style="color:#cbdcf2;">Focus areas:</strong>
+Cybersecurity tools, network security, investigation
+exercises and threat intelligence learning.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section class="about" id="education">
+
+<div class="container">
+
+<div class="section-label">05 / Academic Background</div>
+
+<h2 class="section-title">
+My <span class="gradient-text">Education.</span>
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item reveal">
+
+<div class="timeline-date">
+COMPLETED
+</div>
+
+<h3>Bachelor of Science in Information Technology</h3>
+
+<h4>Gujarat University | Ahmedabad, Gujarat</h4>
+
+<p>
+Academic specialization: Architecture and Network Security.
+</p>
+
+<p style="margin-top:12px;">
+Focused academic learning in information technology,
+computer networks, cybersecurity, cryptography and
+digital forensics.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- CAREER SECTION -->
+
+<section class="career" id="career">
+
+<div class="container">
+
+<div class="section-label">06 / Career Direction</div>
+
+<h2 class="section-title">
+Career <span class="gradient-text">Interests.</span>
+</h2>
+
+<p class="section-description">
+Professional roles and career paths I am interested
+in exploring and developing towards.
+</p>
+
+<div class="career-grid">
+
+<div class="career-card reveal">
+<i class="fas fa-desktop"></i>
+<h3>SOC Analyst</h3>
+</div>
+
+<div class="career-card reveal">
+<i class="fas fa-shield-halved"></i>
+<h3>Cybersecurity Analyst</h3>
+</div>
+
+<div class="career-card reveal">
+<i class="fas fa-magnifying-glass"></i>
+<h3>Digital Forensics Analyst</h3>
+</div>
+
+<div class="career-card reveal">
+<i class="fas fa-network-wired"></i>
+<h3>Network Security Analyst</h3>
+</div>
+
+<div class="career-card reveal">
+<i class="fas fa-lock"></i>
+<h3>Information Security Analyst</h3>
+</div>
+
+<div class="career-card reveal">
+<i class="fas fa-server"></i>
+<h3>Junior Security Operations Analyst</h3>
+</div>
+
+</div>
+
+<div class="open-text reveal">
+<strong>Open to suitable entry-level cybersecurity opportunities,
+internships, technical learning experiences and professional collaborations.</strong>
+</div>
+
+</div>
+</section>
+
+
+<!-- LEARNING SECTION -->
+
+<section id="learning">
+
+<div class="container">
+
+<div class="section-label">07 / Continuous Development</div>
+
+<h2 class="section-title">
+Learning Journey & <span class="gradient-text">Future Goals.</span>
+</h2>
+
+<p class="section-description">
+Committed to continuous learning, technical development
+and deeper understanding of information security.
+</p>
+
+<div class="learning-grid">
+
+<div class="learning-card reveal">
+<i class="fas fa-magnifying-glass-chart"></i>
+<h3>Digital Forensics</h3>
+<p>Developing knowledge of digital evidence and forensic investigation.</p>
+</div>
+
+<div class="learning-card reveal">
+<i class="fas fa-lock"></i>
+<h3>Information Security</h3>
+<p>Exploring information protection and security principles.</p>
+</div>
+
+<div class="learning-card reveal">
+<i class="fas fa-flask"></i>
+<h3>Cybersecurity Research</h3>
+<p>Learning about emerging security threats and research practices.</p>
+</div>
+
+<div class="learning-card reveal">
+<i class="fas fa-network-wired"></i>
+<h3>Network Security</h3>
+<p>Strengthening understanding of secure network infrastructure.</p>
+</div>
+
+<div class="learning-card reveal">
+<i class="fas fa-bug"></i>
+<h3>Threat Intelligence</h3>
+<p>Exploring threat indicators, malware research and intelligence.</p>
+</div>
+
+<div class="learning-card reveal">
+<i class="fas fa-desktop"></i>
+<h3>Security Operations</h3>
+<p>Developing practical knowledge of monitoring and incident investigation.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="section-label">08 / Get In Touch</div>
+
+<h2 class="section-title">
+Let's <span class="gradient-text">Connect.</span>
+</h2>
+
+<p class="section-description">
+Interested in cybersecurity opportunities, internships,
+academic discussions or professional collaborations?
+Feel free to connect.
+</p>
+
+<div class="contact-grid">
+
+<div class="contact-info reveal">
+
+<p>
+Let's connect, collaborate, and build a more secure
+digital future.
+</p>
+
+<div class="contact-item">
+<i class="fas fa-user"></i>
+<div>
+<span>Name</span>
+<strong>Vishakha Rami</strong>
+</div>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-location-dot"></i>
+<div>
+<span>Location</span>
+<strong>Ahmedabad, Gujarat, India</strong>
+</div>
+</div>
+
+<div class="contact-item">
+<i class="fab fa-linkedin-in"></i>
+<div>
+<span>LinkedIn</span>
+<strong>
+<a href="https://www.linkedin.com/in/vishakha-rami-0531bb322/"
+target="_blank" rel="noopener noreferrer">
+View LinkedIn Profile
+</a>
+</strong>
+</div>
+</div>
+
+<div class="contact-item">
+<i class="fab fa-github"></i>
+<div>
+<span>GitHub</span>
+<strong>
+<a href="https://github.com/ramivishakha"
+target="_blank" rel="noopener noreferrer">
+View GitHub Profile
+</a>
+</strong>
+</div>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-envelope"></i>
+<div>
+<span>Email</span>
+<strong>
+<a href="mailto:ramivishaksha83@gmail.com">
+ramivishaksha83@gmail.com
+</a>
+</strong>
+</div>
+</div>
+
+</div>
+
+
+<form class="contact-form reveal" id="contactForm">
+
+<div class="form-group">
+<label for="name">Full Name</label>
+<input type="text" id="name" name="name"
+placeholder="Enter your name" required>
+</div>
+
+<div class="form-group">
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email"
+placeholder="Enter your email" required>
+</div>
+
+<div class="form-group">
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="subject"
+placeholder="Enter subject" required>
+</div>
+
+<div class="form-group">
+<label for="message">Message</label>
+<textarea id="message" name="message"
+placeholder="Write your message..." required></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary">
+Send Message <i class="fas fa-paper-plane"></i>
+</button>
+
+<p id="formStatus" role="status"
+style="font-size:12px;color:#9baac0;margin-top:12px;">
+Fill in the form and click Send Message.
+</p>
+
+</form>
+
+</div>
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-content">
+
+<div>
+<a href="#home" class="logo">
+Vishakha<span>.</span>
+</a>
+
+<p>
+Cybersecurity | Digital Forensics | Network Security
+</p>
+
+<p style="margin-top:8px;">
+© <span id="year"></span> Vishakha Rami. All rights reserved.
+</p>
+</div>
+
+<div class="footer-social">
+
+<a href="https://www.linkedin.com/in/vishakha-rami-0531bb322/"
+target="_blank" rel="noopener noreferrer"
+aria-label="LinkedIn">
+<i class="fab fa-linkedin-in"></i>
+</a>
+
+<a href="https://github.com/ramivishakha"
+target="_blank" rel="noopener noreferrer"
+aria-label="GitHub">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="#contact" aria-label="Email">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.innerHTML = isOpen
+        ? '<i class="fas fa-xmark"></i>'
+        : '<i class="fas fa-bars"></i>';
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+    });
+});
+
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+// SCROLL REVEAL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+
+// CONTACT FORM
+// Replace with your actual professional email address.
+
+
+// CONTACT FORM
+
+// CONTACT FORM
+
+const YOUR_EMAIL = "ramivishaksha83@gmail.com";
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const mailSubject = encodeURIComponent(subject);
+
+    const mailBody = encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\n\nMessage:\n" + message
+    );
+
+    document.getElementById("formStatus").textContent =
+        "Opening your email application...";
+
+    window.location.href =
+        "mailto:" + YOUR_EMAIL +
+        "?subject=" + mailSubject +
+        "&body=" + mailBody;
+
+});
+
+   
+
+</script>
+
+</body>
+</html>
